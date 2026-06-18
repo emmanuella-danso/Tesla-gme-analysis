@@ -86,24 +86,6 @@ These visualizations help identify relationships between market behavior and com
 
 ---
 
-## 🚀 How to Run This Project
-
-Install dependencies:
-
-```bash
-pip install yfinance pandas requests beautifulsoup4 matplotlib
-
-Run in Jupyter Notebook:
-jupyter notebook
-
-##📁 Project Structure
-stock-data-analysis/
-│
-├── stock_analysis.ipynb
-├── README.md
-
-
-
 
 ##📌 Author
 
