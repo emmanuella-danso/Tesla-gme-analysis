@@ -102,7 +102,10 @@ stock-data-analysis/
 ├── stock_analysis.ipynb
 ├── README.md
 
-📌 Author
+
+
+
+##📌 Author
 
 This project was completed as part of the IBM Data Science Professional Certificate (Coursera).
 
